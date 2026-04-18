@@ -28,5 +28,5 @@ I am building a portfolio of frontend, backend, and full-stack projects with a f
 - Full-Stack Flagship Project
 
 ## Links
-- LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN
-- GitHub: https://github.com/YOUR-USERNAME
+- LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/bernard-barnieh-877529239
+- GitHub: https://github.com/Invincible1811
